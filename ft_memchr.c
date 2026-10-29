@@ -12,16 +12,16 @@
 
 #include "libft.h"
 
-void	*ft_memchr(const void *memBlock, int searchChar, size_t size)
+void	*ft_memchr(const void *mem_block, int search_char, size_t size)
 {
 	const unsigned char	*ptr;
 	size_t				i;
 
 	i = 0;
-	ptr = (const unsigned char *)memBlock;
+	ptr = (const unsigned char *)mem_block;
 	while (i < size)
 	{
-		if (ptr[i] == (unsigned char)searchChar)
+		if (ptr[i] == (unsigned char)search_char)
 			return ((void *)&ptr[i]);
 		i++;
 	}

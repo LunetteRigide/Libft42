@@ -12,15 +12,15 @@
 
 #include "libft.h"
 
-char	*ft_strchr(const char *str, int searchChar)
+char	*ft_strchr(const char *str, int search_char)
 {
 	while (*str != '\0')
 	{
-		if (*str == (char)searchChar)
+		if (*str == (char)search_char)
 			return ((char *) str);
 		str++;
 	}
-	if ((char)searchChar == '\0')
+	if ((char)search_char == '\0')
 	{
 		return ((char *)str);
 	}

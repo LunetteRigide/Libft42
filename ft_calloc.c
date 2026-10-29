@@ -12,13 +12,13 @@
 
 #include "libft.h"
 
-void	*ft_calloc(size_t elementCount, size_t elementSize)
+void	*ft_calloc(size_t element_count, size_t element_size)
 {
 	size_t	res;
 	void	*alloc;
 
-	res = elementCount * elementSize;
-	if (elementSize != 0 && (res / elementSize != elementCount))
+	res = element_count * element_size;
+	if (element_size != 0 && (res / element_size != element_count))
 		return (NULL);
 	alloc = malloc(res);
 	if (alloc == NULL)

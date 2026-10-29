@@ -12,7 +12,7 @@
 
 #include "libft.h"
 
-char	*ft_strrchr(const char *str, int searchChar)
+char	*ft_strrchr(const char *str, int search_char)
 {
 	size_t	i;
 
@@ -21,7 +21,7 @@ char	*ft_strrchr(const char *str, int searchChar)
 		i++;
 	while (1)
 	{
-		if (str[i] == (char)searchChar)
+		if (str[i] == (char)search_char)
 			return ((char *)&str[i]);
 		if (i == 0)
 			break ;

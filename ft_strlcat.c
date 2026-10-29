@@ -12,7 +12,7 @@
 
 #include "libft.h"
 
-size_t	ft_strlcat(char *dest, const char *src, size_t destSize)
+size_t	ft_strlcat(char *dest, const char *src, size_t dest_size)
 {
 	int		i;
 	size_t	i_src;
@@ -23,11 +23,11 @@ size_t	ft_strlcat(char *dest, const char *src, size_t destSize)
 	i = 0;
 	while (src[i_src] != '\0')
 		i_src++;
-	while (i_dest < destSize && dest[i_dest] != '\0')
+	while (i_dest < dest_size && dest[i_dest] != '\0')
 		i_dest++;
-	if (i_dest >= destSize)
-		return (destSize + i_src);
-	while (src[i] != '\0' && (i_dest + i + 1) < destSize)
+	if (i_dest >= dest_size)
+		return (dest_size + i_src);
+	while (src[i] != '\0' && (i_dest + i + 1) < dest_size)
 	{
 		dest[i_dest + i] = src[i];
 		i++;

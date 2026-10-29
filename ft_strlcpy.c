@@ -12,7 +12,7 @@
 
 #include "libft.h"
 
-size_t	ft_strlcpy(char *dest, const char *src, size_t destSize)
+size_t	ft_strlcpy(char *dest, const char *src, size_t dest_size)
 {
 	size_t	i;
 	size_t	a;
@@ -20,10 +20,10 @@ size_t	ft_strlcpy(char *dest, const char *src, size_t destSize)
 	a = 0;
 	while (src[a] != '\0')
 		a++;
-	if (destSize == 0)
+	if (dest_size == 0)
 		return (a);
 	i = 0;
-	while ((i + 1) < destSize && src[i] != '\0')
+	while ((i + 1) < dest_size && src[i] != '\0')
 	{
 		dest[i] = src[i];
 		i++;
