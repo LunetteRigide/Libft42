@@ -17,7 +17,7 @@ void	ft_putstr_fd(char *s, int sd)
 	size_t	i;
 
 	i = 0;
-	if (s == NULL)
+	if (s == NULL || sd < 0)
 		return ;
 	while (s[i] != '\0')
 	{
